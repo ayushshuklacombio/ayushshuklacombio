@@ -1,8 +1,30 @@
 # Ayush Shukla
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--8207--4226-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-8207-4226)
+[![Kaggle](https://img.shields.io/badge/Kaggle-ayushivy-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/ayushivy)
+[![Email](https://img.shields.io/badge/Email-ayushshuklaivyleague%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:ayushshuklaivyleague@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-ayushshuklacombio-181717?logo=github&logoColor=white)](https://github.com/ayushshuklacombio)
+
 **High School Student & Independent Machine Learning Researcher**  
 📍 Exploring Computational Biology, Medical Image Computing, and Autonomous Decision Systems through empirical experimentation.  
 📫 Contact: [ayushshuklaivyleague@gmail.com](mailto:ayushshuklaivyleague@gmail.com) | 🆔 ORCID: [0009-0003-8207-4226](https://orcid.org/0009-0003-8207-4226)
+
+---
+
+## 📊 Projects at a Glance
+
+| Project | Domain | Key Result | License |
+| :--- | :--- | :--- | :---: |
+| **[Gallstone-research-](https://github.com/ayushshuklacombio/Gallstone-research-)** | Clinical ML / Biostatistics | `0.7553` AUROC on ultrasound screening ($N=1,924$) | MIT |
+| **[BIOHUB-Cell-Tracking](https://github.com/ayushshuklacombio/BIOHUB-Cell-Tracking)** | 4D Bioimaging / ILP | **`0.91348`** blind LB · `+78%` Division Jaccard | MIT |
+| **[RSNA-Knee-Abnormality-Detection](https://github.com/ayushshuklacombio/RSNA-Knee-Abnormality-Detection)** | Medical Imaging (MRI) | **`0.9586`** Macro ROC-AUC (blind LB) | MIT |
+| **[CASMI-2026-Molecule-ID](https://github.com/ayushshuklacombio/CASMI-2026-Molecule-ID)** | Mass Spec / Cheminformatics | `0.63980` 5-fold OOF MRR@25 · `1.0000` Recall@300 | MIT |
+| **[IEEE-BigData-2026-Traffic-Flow-Bench](https://github.com/ayushshuklacombio/IEEE-BigData-2026-Traffic-Flow-Bench)** | Physics-Informed ML | **`0.87222`** Public (`#198/802`) · **`0.85973`** Private | MIT |
+| **[ARC-Prize-2026-ARC-AGI-3](https://github.com/ayushshuklacombio/ARC-Prize-2026-ARC-AGI-3)** | Autonomous Reasoning Agents | **`29.29`** Private (`#1,813/4,926`) · `23.25` Public | MIT |
+| **[Gemma-4-Developer-Agent](https://github.com/ayushshuklacombio/Gemma-4-Developer-Agent)** | SWE-bench / LLM Agents | **`0.18`** Public (`#1,497/7,139`) · **`0.15`** Private | MIT |
+| **[pokemon-tcg-ai-battle](https://github.com/ayushshuklacombio/pokemon-tcg-ai-battle)** | Imperfect-Info Game AI | `70.0%` (`14/20`) paired wins · `0` legality errors | MIT |
+| **[kaggriculture-ai-simulation](https://github.com/ayushshuklacombio/kaggriculture-ai-simulation)** | Multi-Agent Market Sim | `70.0%` vs. *The 2945 Farm* · `100%` vs. baseline | Apache-2.0 |
+| **[kaggle-ai-agent-security](https://github.com/ayushshuklacombio/kaggle-ai-agent-security)** | AI Safety / Red-Teaming | **`147.530`** Public LB · `0` timeouts / 300 evals | MIT |
 
 ---
 
@@ -111,4 +133,6 @@ In accordance with modern technical research practices, large language model too
 1. [`Gallstone-research-`](https://github.com/ayushshuklacombio/Gallstone-research-) — Cross-cohort generalization & ultrasound ground truth validation ($N = 22,353$).
 2. [`BIOHUB-Cell-Tracking`](https://github.com/ayushshuklacombio/BIOHUB-Cell-Tracking) — 4D embryonic cell lineage reconstruction from anisotropic light-sheet microscopy.
 3. [`RSNA-Knee-Abnormality-Detection`](https://github.com/ayushshuklacombio/RSNA-Knee-Abnormality-Detection) — Multi-plane knee MRI abnormality detection with biomechanical kinematic priors.
-4. [`pokemon-tcg-ai-battle`](https://github.com/ayushshuklacombio/pokemon-tcg-ai-battle) — Empirical evaluation of autonomous decision agents under imperfect information.
+4. [`CASMI-2026-Molecule-ID`](https://github.com/ayushshuklacombio/CASMI-2026-Molecule-ID) — Multi-modal Fourier dual-encoder & LightGBM LambdaRank for mass spectrometry.
+5. [`IEEE-BigData-2026-Traffic-Flow-Bench`](https://github.com/ayushshuklacombio/IEEE-BigData-2026-Traffic-Flow-Bench) — Physics-coordinated state variance ensembling & topology-aware queue swaps.
+6. [`Gemma-4-Developer-Agent`](https://github.com/ayushshuklacombio/Gemma-4-Developer-Agent) — Single-agent vs. multi-agent SWE-bench architectures & AST parallel-edit verification.
