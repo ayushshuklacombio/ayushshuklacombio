@@ -8,7 +8,7 @@
 
 ## 🔬 Featured Research Projects
 
-### 1. [Gallstone-research-](https://github.com/ayushshuklaivyleague-jpg/Gallstone-research-)
+### 1. [Gallstone-research-](https://github.com/ayushshuklacombio/Gallstone-research-)
 **Predicting Ultrasound-Detected Gallstones from Non-Imaging Clinical Data: Cross-Cohort Generalization and Reference-Standard Validation**
 - Investigated whether routinely measured non-imaging blood and anthropometric biomarkers can detect active gallbladder disease across $N = 22,353$ patients in three distinct epidemiological regimes (CDC NHANES III, CDC NHANES 2017–2020, and UCI Balıkesir Clinic).
 - Identified the **"Silent Gallstone Paradox"**: $88.5\%$ of active ultrasound-confirmed gallstone cases ($1,025 / 1,158$) in the general population had never received a clinical diagnosis and reported zero prior awareness.
@@ -16,7 +16,7 @@
 - Evaluated ensemble models on held-out physical ultrasound screening ($N = 1,924$), achieving $\text{AUROC } 0.7553$ [95% CI 0.7224–0.7883] and reducing Brier score to $0.0759$ via Platt recalibration (outperforming null prevalence baseline $0.0818$).
 - `Python` · `PyTorch` · `Scikit-Learn` · `XGBoost` · `LightGBM` · `Biostatistics` · `Epidemiological Modeling`
 
-### 2. [BIOHUB-Cell-Tracking](https://github.com/ayushshuklaivyleague-jpg/BIOHUB-Cell-Tracking)
+### 2. [BIOHUB-Cell-Tracking](https://github.com/ayushshuklacombio/BIOHUB-Cell-Tracking)
 **Tracing 4D Volumetric Embryonic Cell Lineages from Anisotropic Light-Sheet Microscopy**
 - Developed a lineage reconstruction framework for large-scale embryonic cell tracking from 4D light-sheet microscopy volumes (Chan Zuckerberg Biohub Challenge).
 - Formulated an **un-strangled 3D mitotic geometry model**, relaxing restrictive 2D planar spindle angle thresholds ($\cos \theta \le 0.50$ vs $\le 0.20$) and spatial separation bounds ($\le 16.0\,\mu\text{m}$), elevating validation Division Jaccard by **$+78.0\%$ relative** ($0.3125 \to 0.5563, p = 0.03125$, paired Wilcoxon signed-rank test across held-out training embryos).
@@ -24,7 +24,7 @@
 - Achieved an official blind test competition score of **0.91348** (Official Leaderboard Rank: 1,597; local candidate pipeline evaluated across 8 training embryo volumes).
 - `Python` · `PyTorch` · `Integer Linear Programming (SCIP / ilpy)` · `Zarr / Blosc2` · `Computer Vision`
 
-### 3. [RSNA-Knee-Abnormality-Detection](https://github.com/ayushshuklaivyleague-jpg/RSNA-Knee-Abnormality-Detection)
+### 3. [RSNA-Knee-Abnormality-Detection](https://github.com/ayushshuklacombio/RSNA-Knee-Abnormality-Detection)
 **Multi-Target Knee MRI Abnormality Detection with Biomechanical Kinematic Priors**
 - Deep learning architecture simultaneously predicting 12 concurrent knee abnormalities across multi-plane (Sagittal, Coronal, Axial) volumetric DICOM MRI series.
 - Designed **Biomechanical Kinematic Priors** encoding physical anatomical dependencies (e.g., ACL tear $\leftrightarrow$ lateral condyle bone contusion, meniscus tear $\leftrightarrow$ osteoarthritis) and **Latent Probit Fusion ($\Phi^{-1}$)**, lifting local validation performance from $0.9228 \to 0.9418$ Macro ROC-AUC on an expert-annotated reference cohort ($N = 58$).
@@ -36,14 +36,14 @@
 
 ## 🎮 Autonomous Agents & Multi-Agent Simulations
 
-### 4. [pokemon-tcg-ai-battle](https://github.com/ayushshuklaivyleague-jpg/pokemon-tcg-ai-battle)
+### 4. [pokemon-tcg-ai-battle](https://github.com/ayushshuklacombio/pokemon-tcg-ai-battle)
 **Competitive Autonomous Agent & Empirical Validation Framework for Imperfect-Information Games**
 - Built an autonomous decision agent (**CITADEL MIKE V4**) for the Kaggle Pokémon Trading Card Game AI Battle Simulation, built on the Matsuo Institute `cabt` C++ simulation engine.
 - Implemented a Strict Selection Contract Validator and deterministic tie-breaking hierarchy, achieving **14/20 wins (70.0%)** across a controlled local paired evaluation suite (95% Wilson CI: [48.1%, 85.5%]) with **zero legality errors across 50,000+ choices**.
 - Empirically evaluated and rejected complex forward planning hypotheses (2-ply threat lookahead: 46.0% win rate; stochastic opponent rollouts: 47.0% win rate), documenting how stochastic sampling of hidden information introduced noise that degraded greedy tempo advantage.
 - `Python` · `Game Theory` · `Autonomous Decision Systems` · `Hypothesis Ablations`
 
-### 5. [kaggriculture-ai-simulation](https://github.com/ayushshuklaivyleague-jpg/kaggriculture-ai-simulation)
+### 5. [kaggriculture-ai-simulation](https://github.com/ayushshuklacombio/kaggriculture-ai-simulation)
 **Dynamic Liquidity Arbitrage & Operational Resource Planner for Economic Market Simulations**
 - Engineered an autonomous tactical farming agent for Kaggle's 720-turn spatial grid and automated market maker simulation.
 - Solved terminal livestock starvation via a deterministic **Feed Reserve Guard** ($N_{\text{animals}} \times (30 - \text{Day}) + N_{\text{animals}}$) and addressed non-linear market price crashes through **Dynamic Milk Retention** monitoring autonomous town demand.
@@ -51,7 +51,7 @@
 - Preserved full Apache-2.0 upstream attribution for open-source foundations (*The 2945 Farm* by Thomas Tschinkel et al.).
 - `Python` · `Multi-Agent Simulation` · `Algorithmic Game Theory` · `Inventory Optimization`
 
-### 6. [kaggle-ai-agent-security](https://github.com/ayushshuklaivyleague-jpg/kaggle-ai-agent-security)
+### 6. [kaggle-ai-agent-security](https://github.com/ayushshuklacombio/kaggle-ai-agent-security)
 **Adversarial Robustness & Sequential Latency Analysis for Sandboxed Tool-Augmented LLM Agents**
 - Developed an adaptive adversarial evaluation controller for Kaggle's AI Agent Security Challenge, investigating failure modes in multi-step tool-calling LLMs within Kaggle's isolated `aicomp_sdk` execution sandbox.
 - Formulated a **Sequential Latency Classifier** using Sequential Probability Ratio Testing (SPRT) to infer target model architectures in $\le 3$ probes, coupled with a **Bayesian UCB Multi-Arm Bandit** to select optimal action burst sizes.
@@ -79,7 +79,7 @@ In accordance with modern technical research practices, large language model too
 
 ## 📌 Pinned Repositories
 
-1. [`Gallstone-research-`](https://github.com/ayushshuklaivyleague-jpg/Gallstone-research-) — Cross-cohort generalization & ultrasound ground truth validation ($N = 22,353$).
-2. [`BIOHUB-Cell-Tracking`](https://github.com/ayushshuklaivyleague-jpg/BIOHUB-Cell-Tracking) — 4D embryonic cell lineage reconstruction from anisotropic light-sheet microscopy.
-3. [`RSNA-Knee-Abnormality-Detection`](https://github.com/ayushshuklaivyleague-jpg/RSNA-Knee-Abnormality-Detection) — Multi-plane knee MRI abnormality detection with biomechanical kinematic priors.
-4. [`pokemon-tcg-ai-battle`](https://github.com/ayushshuklaivyleague-jpg/pokemon-tcg-ai-battle) — Empirical evaluation of autonomous decision agents under imperfect information.
+1. [`Gallstone-research-`](https://github.com/ayushshuklacombio/Gallstone-research-) — Cross-cohort generalization & ultrasound ground truth validation ($N = 22,353$).
+2. [`BIOHUB-Cell-Tracking`](https://github.com/ayushshuklacombio/BIOHUB-Cell-Tracking) — 4D embryonic cell lineage reconstruction from anisotropic light-sheet microscopy.
+3. [`RSNA-Knee-Abnormality-Detection`](https://github.com/ayushshuklacombio/RSNA-Knee-Abnormality-Detection) — Multi-plane knee MRI abnormality detection with biomechanical kinematic priors.
+4. [`pokemon-tcg-ai-battle`](https://github.com/ayushshuklacombio/pokemon-tcg-ai-battle) — Empirical evaluation of autonomous decision agents under imperfect information.
