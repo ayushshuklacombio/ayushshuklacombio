@@ -2,7 +2,7 @@
 
 **High School Student & Independent Machine Learning Researcher**  
 📍 Exploring Computational Biology, Medical Image Computing, and Autonomous Decision Systems through empirical experimentation.  
-📫 Contact: [ayushshuklaivyleague@gmail.com](mailto:ayushshuklaivyleague@gmail.com) | ORCID - 0009-0002-9306-9447
+📫 Contact: [ayushshuklaivyleague@gmail.com](mailto:ayushshuklaivyleague@gmail.com) | 🆔 ORCID: [0009-0003-8207-4226](https://orcid.org/0009-0003-8207-4226)
 
 ---
 
